@@ -14,7 +14,7 @@
 I'm a software engineer based in Afghanistan, focused on building scalable web and mobile applications, reliable backend systems, and intuitive digital experiences. I also lead and mentor developers and teach web development and machine learning.
 
 **BS Software Engineering** · Institute of Management Sciences, Peshawar, Pakistan  
-**3+ years** in web and mobile development · **5+ years** in graphic design
+**5+ years** in web and mobile development 
 
 ## What I build
 
