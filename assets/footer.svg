@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="88" viewBox="0 0 1200 88" role="img" aria-labelledby="title">
+  <title id="title">Idrees Mohammadi — Build with purpose</title>
+  <rect width="1200" height="88" rx="17" fill="#0E1826"/>
+  <g fill="none" stroke="#6EE7F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M32 25H44M38 25V63M32 63H44M52 63V25L64 42L76 25V63"/>
+    <path d="M96 44H130" stroke="#40576A"/>
+  </g>
+  <text x="150" y="51" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#E2E8F0">Idrees Mohammadi</text>
+  <text x="1162" y="51" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#A7BACB">Build with purpose.</text>
+</svg>

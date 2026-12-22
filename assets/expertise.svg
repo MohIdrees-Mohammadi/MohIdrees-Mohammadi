@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="210" viewBox="0 0 1200 210" role="img" aria-labelledby="title desc">
+  <title id="title">Engineering expertise</title>
+  <desc id="desc">Three connected layers of expertise: web platforms, mobile experiences and backend systems.</desc>
+  <rect width="1200" height="210" rx="20" fill="#0E1826"/>
+  <path d="M400 25V185M800 25V185" stroke="#304152"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <g transform="translate(38 34)">
+      <rect x="0" y="0" width="58" height="58" rx="13" fill="#172D3D"/>
+      <g fill="none" stroke="#83E5EE" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+        <rect x="10" y="14" width="38" height="30" rx="3"/><path d="M10 22H48M23 29L18 34L23 39M35 29L40 34L35 39"/>
+      </g>
+      <text x="0" y="103" font-size="30" font-weight="700" fill="#F1F5F9">Web platforms</text>
+      <text x="0" y="135" font-size="21" fill="#A9BACC">Responsive applications</text>
+    </g>
+    <g transform="translate(438 34)">
+      <rect x="0" y="0" width="58" height="58" rx="13" fill="#172D3D"/>
+      <g fill="none" stroke="#83E5EE" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="18" y="9" width="22" height="40" rx="5"/><path d="M25 15H33M25 43H33M23 29L27 33L35 24"/>
+      </g>
+      <text x="0" y="103" font-size="30" font-weight="700" fill="#F1F5F9">Mobile experiences</text>
+      <text x="0" y="135" font-size="21" fill="#A9BACC">Android and iOS</text>
+    </g>
+    <g transform="translate(838 34)">
+      <rect x="0" y="0" width="58" height="58" rx="13" fill="#172D3D"/>
+      <g fill="none" stroke="#83E5EE" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+        <rect x="10" y="11" width="38" height="14" rx="3"/><rect x="10" y="33" width="38" height="14" rx="3"/><path d="M16 18H19M16 40H19M26 18H42M26 40H42"/>
+      </g>
+      <text x="0" y="103" font-size="30" font-weight="700" fill="#F1F5F9">Backend systems</text>
+      <text x="0" y="135" font-size="21" fill="#A9BACC">APIs and real-time services</text>
+    </g>
+  </g>
+</svg>

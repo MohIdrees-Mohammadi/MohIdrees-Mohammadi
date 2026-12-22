@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">Idrees Mohammadi — Software Engineer and Technical Lead</title>
+  <desc id="desc">Midnight editorial banner with a cyan accent and an abstract layered system architecture illustration.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#0B1220"/><stop offset="1" stop-color="#101E2D"/>
+    </linearGradient>
+    <linearGradient id="plane" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#173244"/><stop offset="1" stop-color="#101B2C"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#52677D" stroke-opacity=".15" stroke-width="1"/>
+    </pattern>
+    <clipPath id="clip"><rect width="1200" height="340" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="340" fill="url(#bg)"/>
+    <rect x="760" width="440" height="340" fill="url(#grid)"/>
+    <path d="M755 0V340" stroke="#25394A" stroke-width="1"/>
+    <path d="M0 339H1200" stroke="#203346" stroke-width="2"/>
+    <rect x="48" y="43" width="4" height="18" rx="2" fill="#67E8F9"/>
+    <text x="68" y="58" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#83DDED" letter-spacing="2">SOFTWARE ENGINEER</text>
+    <text x="48" y="147" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="700" letter-spacing="-2.2" fill="#F5F8FC">Idrees Mohammadi</text>
+    <text x="51" y="196" font-family="Arial, Helvetica, sans-serif" font-size="27" fill="#CAD5E2">Full-stack development / Mobile / Technical leadership</text>
+    <path d="M51 232H700" stroke="#304052"/>
+    <text x="51" y="279" fill="#AAB9C9" font-family="Arial, Helvetica, sans-serif" font-size="22">Building reliable software for real-world problems.</text>
+    <g fill="none" stroke-linejoin="round">
+      <path d="M820 60H845M820 60V85M1140 60H1115M1140 60V85M820 280H845M820 280V255M1140 280H1115M1140 280V255" stroke="#566B80" stroke-width="1.5"/>
+      <path d="M980 54V282M835 170H1125" stroke="#38546A" stroke-dasharray="4 7" stroke-width="1"/>
+      <path d="M850 195L980 130L1110 195L980 260Z" fill="#0E1B2B" stroke="#4A7184" stroke-width="1.4"/>
+      <path d="M850 160L980 95L1110 160L980 225Z" fill="url(#plane)" stroke="#6497A4" stroke-width="1.5"/>
+      <path d="M850 125L980 60L1110 125L980 190Z" fill="url(#plane)" stroke="#7DDDE9" stroke-width="2"/>
+      <path d="M900 125L980 85L1060 125L980 165Z" stroke="#6AD4E4" stroke-opacity=".7" stroke-width="1.3"/>
+      <path d="M980 85V165M900 125H1060" stroke="#6AD4E4" stroke-opacity=".3"/>
+      <path d="M850 125V195M1110 125V195M980 190V260" stroke="#70BDCE" stroke-opacity=".55" stroke-dasharray="4 5"/>
+      <path d="M980 104L1023 125L980 146L937 125Z" stroke="#67E8F9" stroke-width="2" fill="#173D4C"/>
+      <circle cx="980" cy="125" r="5" fill="#A5F3FC"/>
+      <circle cx="850" cy="125" r="3.5" fill="#67E8F9"/><circle cx="1110" cy="125" r="3.5" fill="#67E8F9"/>
+      <circle cx="980" cy="260" r="3" fill="#67E8F9"/>
+    </g>
+    <path d="M48 317H130" stroke="#67E8F9" stroke-width="2"/>
+    <path d="M134 317H220" stroke="#334C61" stroke-width="2"/>
+  </g>
+</svg>

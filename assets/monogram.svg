@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img" aria-labelledby="title">
+  <title id="title">IM — Idrees Mohammadi monogram</title>
+  <rect x="1" y="1" width="94" height="94" rx="21" fill="#111E2D" stroke="#365468" stroke-width="2"/>
+  <path d="M21 25H35M28 25V71M21 71H35M43 71V25L57 44L72 25V71" stroke="#90E9F3" stroke-width="4.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="76" cy="76" r="3" fill="#67E8F9"/>
+</svg>
